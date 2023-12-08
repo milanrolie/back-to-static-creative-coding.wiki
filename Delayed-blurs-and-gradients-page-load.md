@@ -17,6 +17,9 @@ Dit heeft mij laten inzien dat ik de opdracht beter met HTML, CSS en Javascript 
 
 Omdat ik een redelijk specifieke uitdaging voor mijzelf had gezet was het ontwerp al redelijk rond. Ik wilde door middel van happy accidents en creative coding mijn eindresultaat sterk laten beïnvloeden. Ik heb een basis schets gemaakt met een simpele breakdown om te kijken of wat ik in mijn hoofd had klopte. 
 
+<img width="626" alt="image" src="https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/1dd32e52-d7da-45d4-9227-26b1066c1060">
+
+
 ### Code
 
 Mijn animatie bestaat uit twee componenten, het eerste component is de “delayed” animatie en het tweede component de “page load”. In component één begin ik met een grote gradient achtergrond, hier is vervolgens een afbeelding overheen gezet die met een opacity en blur onderdelen van de achtergrond laat zien. Verder is er nog een SVG met ook een lage opacity, blur en CSS animatie. Hierboven is een titel geplaatst waar het concept te lezen is. 
