@@ -17,7 +17,7 @@ Dit heeft mij laten inzien dat ik de opdracht beter met HTML, CSS en Javascript 
 
 Omdat ik een redelijk specifieke uitdaging voor mijzelf had gezet was het ontwerp al redelijk rond. Ik wilde door middel van happy accidents en creative coding mijn eindresultaat sterk laten beïnvloeden. Ik heb een basis schets gemaakt met een simpele breakdown om te kijken of wat ik in mijn hoofd had klopte. 
 
-<img width="626" alt="image" src="https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/1dd32e52-d7da-45d4-9227-26b1066c1060">
+<img width="630" alt="image" src="https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/303be45d-cccb-44d9-8e15-b56ba5493c83">
 
 
 ### Code
