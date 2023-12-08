@@ -19,6 +19,9 @@ Omdat ik een redelijk specifieke uitdaging voor mijzelf had gezet was het ontwer
 
 <img width="630" alt="image" src="https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/303be45d-cccb-44d9-8e15-b56ba5493c83">
 
+<img width="782" alt="image" src="https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/f7cb1231-6132-4e9f-9e1f-5bd597411139">
+
+
 
 ### Code
 
