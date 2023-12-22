@@ -14,4 +14,3 @@ Ik ben aan de hand van de uitkomst van de concept roulette aan de slag gegaan me
 
 <img width="1000" alt="image" src="https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/52e1bf11-6898-494e-aa75-240b522dce7d">
 
-### Code 
