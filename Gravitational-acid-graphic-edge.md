@@ -1,5 +1,6 @@
 ## Week 3
 
+![ezgif com-optimize](https://github.com/milanrolie/back-to-static-creative-coding/assets/112857190/7e7a3c61-8bbb-4a23-b96a-26c5efc339db)
 
 
 ### Het idee 
